@@ -16,11 +16,15 @@
 
 The patient sees a receipt, pending counts and a direct link to the staff view. Both views use the same browser-local demo state. The update also improves dialog contrast and preserves requests across reloads when local storage is available.
 
+## Functional validation — 2026-12-21
+
+**PASS (fictional workflow only):** 12 manual checks on the published demo covered patient and staff screens, confirmation, rescheduling approval/decline, consultation choices and private requests, local receipt/status updates, reminder recalculation, reload persistence and reset. See the [functional validation record](VALIDATION_V0.2.md) for the test fixture, expected and observed results, repeatable walkthrough and untested cases. The tests were AI-assisted at the student's request; no real patient data was used.
+
 ## Scope
 
 Only fictional appointments are used. The two roles are simulated in one browser without separate access controls. Use the same tab for the walkthrough. No real messages, appointments or referrals are sent. Use fictional choices only and reset after use on shared devices.
 
-The reminder schedule uses example rules based on lead time. Clinical effectiveness and optimal timing have not been evaluated.
+The reminder schedule uses example rules based on lead time. Only the long-wait examples were exercised; shorter-wait branches, clinical effectiveness and optimal timing have not been evaluated. Browser-local state is not a secure clinical record, and reset is not a secure-erasure guarantee. The staff view is not a complete rescheduling audit trail. No cross-device synchronization, real messaging, role authentication or clinical backend is implemented.
 
 ## Run locally
 
